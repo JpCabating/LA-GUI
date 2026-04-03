@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" prefHeight="233.0" prefWidth="252.0" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.numbercounter.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="70.0" />
+    </padding>
+   <children>
+      <TextField fx:id="countLabel" promptText="0" />
+      <HBox prefHeight="100.0" prefWidth="200.0" spacing="50.0">
+         <children>
+            <Button fx:id="increaseButton" mnemonicParsing="false" onAction="#onIncreaseClick" text="Increase">
+               <HBox.margin>
+                  <Insets />
+               </HBox.margin></Button>
+            <Button fx:id="decreaseButton" mnemonicParsing="false" onAction="#onDecreaseClick" text="Decrease">
+               <HBox.margin>
+                  <Insets left="35.0" />
+               </HBox.margin></Button>
+         </children>
+      </HBox>
+   </children>
+</VBox>
